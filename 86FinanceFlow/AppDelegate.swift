@@ -2,7 +2,7 @@
 //  AppDelegate.swift
 //  86FinanceFlow
 //
-//  Created by Роман Главацкий on 09.02.2026.
+//  Created by Brut Rerdugfri on 09.02.2026.
 //
 
 import UIKit

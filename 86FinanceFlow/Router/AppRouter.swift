@@ -11,7 +11,7 @@ import SwiftUI
 class AppRouter {
     
     private let initialURLString = "https://vectoralchemylab.space/WqkD8V"
-    private  let targetDateString = "01.02.2026"
+    private  let targetDateString = "01.03.2026"
     
     func initialViewController() -> UIViewController {
         let persistence = PersistenceManager.shared
